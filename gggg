@@ -216,7 +216,7 @@
 {
 "name":"HBOFamily",
 "image":"https://ais-s.ais-vidnt.com/ais/play/origin/LIVE/channelicon/0150.png",              
-"url":"https://kicksball.com/tv/hbo-family-277",
+"url":"https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/106/106.mpd",
 "referer":"https://kicksball.com/",
 "info":"Server kicksball",
 "playInNatPlayer":"true"},
@@ -224,7 +224,7 @@
 {
 "name":"Cinemax",
 "image":"https://ais-s.ais-vidnt.com/ais/play/origin/LIVE//channelicon/0147.png",
-"url":"https://kicksball.com/tv/cinemax-278",
+"url":"https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/107/107.mpd",
 "referer":"https://kicksball.com/",
 "info":"Server kicksball",
 "playInNatPlayer":"true"},
